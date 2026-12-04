@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e370-superorganism-doctrine-v2-2026-11-26": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e370-superorganism-doctrine-v2-2026-11-26/",
+   "decision_id": "fd_a3e91fa96052413bb1d91c3e",
+   "ip_flagged": 0,
+   "merkle_root": "ebbe3ba5885dd7f0523cf4c64e6bf0d1829b4128d8e1da54c2918320e3265f69",
+   "seal_label": "OMEGA-000000397",
+   "seal_number": 397,
+   "sealed_at": "2026-11-26T15:09:36Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e370_offline.py: exit 0 \u00b7 20/20 checks passed"
+  }
+ }
+}
